@@ -8,3 +8,4 @@ ____________________________________
 # 使用案例規格
 ![](https://github.com/bobohuman/sowfare/blob/master/picture.png)
 # 類別圖
+![](https://github.com/bobohuman/sowfare/blob/master/picture3.png)
