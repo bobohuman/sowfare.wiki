@@ -12,4 +12,4 @@ ____________________________________
 # 上架商品類別圖
 ![](https://github.com/bobohuman/sowfare/blob/master/wiki/賣家上架商品後的類別圖.png)
 # 上架商品循序圖
-![](https://github.com/bobohuman/sowfare/blob/master/wiki/賣家上架商品的循序圖.png)
+![](https://github.com/bobohuman/sowfare/blob/master/wiki/賣家上架商品循序圖.png)
