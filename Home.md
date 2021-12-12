@@ -9,3 +9,5 @@ ____________________________________
 ![](https://github.com/bobohuman/sowfare/blob/master/wiki/picture.png)
 # 類別圖
 ![](https://github.com/bobohuman/sowfare/blob/master/wiki/picture3.png)
+# 上架商品類別圖!
+[](wiki/賣家上架商品後的類別圖.png)
