@@ -5,7 +5,7 @@ ____________________________________
 小組成員: D0983064 裴鼎軒、 D0885494 李柏村、 D841291 吳佳琪  
 # 使用案例設計圖 
 ![](https://user-images.githubusercontent.com/75261210/148678892-2ab11dee-b840-4dd8-be19-058609c46097.png)
-![](https://user-images.githubusercontent.com/75261210/148678726-c6e81979-0dcc-46be-8d53-0d798aa078dd.png)
+![](https://user-images.githubusercontent.com/75261210/148678915-88f39bd1-f264-4922-9914-459588f1e10e.png)
 # 使用案例規格
 ![](https://user-images.githubusercontent.com/75261210/148678727-9b24bb79-b3cc-4ff8-80e5-c444eb1730ae.png)
 ![](https://user-images.githubusercontent.com/75261210/148678728-9d67d33c-3486-41f6-8710-6a3118f5287f.png)
