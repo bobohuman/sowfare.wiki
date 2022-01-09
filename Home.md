@@ -10,8 +10,6 @@ ____________________________________
 ![](https://user-images.githubusercontent.com/75261210/148678980-96cc8080-ab1f-4d6e-b665-2827c10dcc3e.png)
 ![](https://user-images.githubusercontent.com/75261210/148678981-b42b1737-df3a-4d28-a908-b30237a5f5bf.png)
 # 類別圖
-![](https://github.com/bobohuman/sowfare/blob/master/wiki/picture3.png)
-# 上架商品類別圖
-![](https://github.com/bobohuman/sowfare/blob/master/wiki/賣家上架商品後的類別圖.png)
+![](https://github.com/bobohuman/sowfare/blob/master/wiki/class.png)
 # 上架商品循序圖
-![](https://github.com/bobohuman/sowfare/blob/master/wiki/賣家上架商品循序圖.png)
+![](https://github.com/bobohuman/sowfare/blob/master/wiki/turn1.png)
