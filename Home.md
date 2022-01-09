@@ -13,3 +13,5 @@ ____________________________________
 ![](https://github.com/bobohuman/sowfare/blob/master/wiki/class.png)
 # 上架商品循序圖
 ![](https://github.com/bobohuman/sowfare/blob/master/wiki/turn1.png)
+![](https://github.com/bobohuman/sowfare/blob/master/wiki/turn2.png)
+![](https://github.com/bobohuman/sowfare/blob/master/wiki/turn3.png)
