@@ -4,7 +4,7 @@ ____________________________________
 專題名稱: 租借網站  
 小組成員: D0983064 裴鼎軒、 D0885494 李柏村、 D841291 吳佳琪  
 # 使用案例設計圖 
-![](https://github.com/bobohuman/sowfare/blob/master/wiki/picture2.png) 
+![](https://user-images.githubusercontent.com/75261210/148678723-71dc944d-2dce-4a61-830b-4717b5c7296c.png)
 # 使用案例規格
 ![](https://github.com/bobohuman/sowfare/blob/master/wiki/picture.png)
 # 類別圖
